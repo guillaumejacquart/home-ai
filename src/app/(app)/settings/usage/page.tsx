@@ -159,7 +159,7 @@ export default function UsageSettingsPage() {
 
       {/* Quotas */}
       <Card>
-        <h2 className="font-semibold text-brand-dark">{t("usageQuotaTitle")}</h2>
+        <h2 className="font-semibold text-brand">{t("usageQuotaTitle")}</h2>
         <p className="mt-1 text-sm text-muted">{t("usageQuotaDescription")}</p>
         <div className="mt-4 grid gap-4 sm:grid-cols-3">
           <Field label={t("quotaDailyLabel")}>
@@ -221,7 +221,7 @@ export default function UsageSettingsPage() {
                     <>
                       <div className="mt-2 h-1.5 rounded bg-line">
                         <div
-                          className={`h-1.5 rounded ${pct >= 100 ? "bg-danger" : pct >= 80 ? "bg-amber-500" : "bg-success"}`}
+                          className={`h-1.5 rounded ${pct >= 100 ? "bg-danger" : pct >= 80 ? "bg-amber-500" : "bg-ok"}`}
                           style={{ width: `${pct}%` }}
                         />
                       </div>
@@ -237,7 +237,7 @@ export default function UsageSettingsPage() {
 
           {summary.byDay.length > 0 && (
             <Card>
-              <h3 className="font-semibold text-brand-dark">{t("usageByDayTitle")}</h3>
+              <h3 className="font-semibold text-brand">{t("usageByDayTitle")}</h3>
               <div className="mt-3 overflow-x-auto">
                 <div className="flex items-end gap-1" style={{ height: 80 }}>
                   {summary.byDay.map((d) => {
@@ -246,7 +246,7 @@ export default function UsageSettingsPage() {
                     return (
                       <div key={d.date} className="flex flex-1 flex-col items-center gap-1">
                         <div
-                          className="w-full rounded bg-brand-dark"
+                          className="w-full rounded bg-brand"
                           style={{ height: h }}
                           title={`${d.date}: ${formatTokens(d.tokens)}`}
                         />
@@ -261,7 +261,7 @@ export default function UsageSettingsPage() {
 
           <div className="grid gap-6 lg:grid-cols-2">
             <Card>
-              <h3 className="font-semibold text-brand-dark">{t("usageByFeatureTitle")}</h3>
+              <h3 className="font-semibold text-brand">{t("usageByFeatureTitle")}</h3>
               <div className="mt-3 space-y-1">
                 {summary.byFeature.length === 0 ? (
                   <p className="text-sm text-muted">{t("usageEmpty")}</p>
@@ -281,7 +281,7 @@ export default function UsageSettingsPage() {
               </div>
             </Card>
             <Card>
-              <h3 className="font-semibold text-brand-dark">{t("usageByModelTitle")}</h3>
+              <h3 className="font-semibold text-brand">{t("usageByModelTitle")}</h3>
               <div className="mt-3 space-y-1">
                 {summary.byModel.length === 0 ? (
                   <p className="text-sm text-muted">{t("usageEmpty")}</p>
@@ -309,7 +309,7 @@ export default function UsageSettingsPage() {
       {/* Recent calls */}
       <Card>
         <div className="flex items-center justify-between">
-          <h3 className="font-semibold text-brand-dark">{t("usageRecentTitle")}</h3>
+          <h3 className="font-semibold text-brand">{t("usageRecentTitle")}</h3>
           <Button size="sm" variant="ghost" onClick={() => void loadUsage()}>
             {tCommon("reload")}
           </Button>
@@ -351,7 +351,7 @@ export default function UsageSettingsPage() {
 
       {isAdmin && family && (
         <Card>
-          <h3 className="font-semibold text-brand-dark">{t("usageFamilyTitle")}</h3>
+          <h3 className="font-semibold text-brand">{t("usageFamilyTitle")}</h3>
           <p className="mt-1 text-sm text-muted">{t("usageFamilyDescription")}</p>
           <div className="mt-3 space-y-1">
             <div className="flex justify-between text-xs font-semibold">

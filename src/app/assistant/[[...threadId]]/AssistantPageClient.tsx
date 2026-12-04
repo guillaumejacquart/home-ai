@@ -69,10 +69,10 @@ export function AssistantPageClient({
             {sidebarOpen ? <X className="size-5" /> : <Menu className="size-5" />}
           </button>
           <Link href="/" className="flex items-center gap-2">
-            <span className="flex size-8 items-center justify-center rounded-lg bg-gradient-to-br from-brand to-accent text-white shadow-sm">
+            <span className="flex size-8 items-center justify-center rounded-lg bg-gradient-to-br from-brand to-brand text-white shadow-sm">
               <Sparkles className="size-4" />
             </span>
-            <span className="hidden font-bold tracking-tight text-brand-dark sm:inline">Home AI</span>
+            <span className="hidden font-bold tracking-tight text-brand sm:inline">Home AI</span>
           </Link>
           <span className="hidden items-center gap-1.5 rounded-full border border-line bg-canvas px-2.5 py-1 text-xs font-medium text-muted sm:inline-flex">
             <Bot className="size-3.5" />

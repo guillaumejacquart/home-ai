@@ -955,7 +955,7 @@ export function StorageExplorer({
         <Card>
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
-              <h2 className="font-semibold text-brand-dark">{t("title")}</h2>
+              <h2 className="font-semibold text-brand">{t("title")}</h2>
               <p className="text-sm text-muted">{t("description")}</p>
             </div>
             <div className="flex flex-wrap items-center gap-2">
@@ -1122,7 +1122,7 @@ export function StorageExplorer({
                       <Link
                         href={editHref(entry)}
                         title={t("edit")}
-                        className="inline-flex items-center justify-center rounded-lg px-3 py-1.5 text-sm font-semibold text-muted hover:bg-brand-light hover:text-ink"
+                        className="inline-flex items-center justify-center rounded-lg px-3 py-1.5 text-sm font-semibold text-muted hover:bg-brand-soft hover:text-ink"
                       >
                         <Pencil className="size-4" />
                       </Link>
@@ -1318,7 +1318,7 @@ export function StorageExplorer({
         <Card>
           <div className="flex items-center justify-between">
             <div>
-              <h3 className="font-semibold text-brand-dark">{t("manifestTitle")}</h3>
+              <h3 className="font-semibold text-brand">{t("manifestTitle")}</h3>
               <p className="text-sm text-muted">{t("manifestDescription")}</p>
             </div>
             {!manifestOpen ? (

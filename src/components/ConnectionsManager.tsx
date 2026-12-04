@@ -172,7 +172,7 @@ export function ConnectionsManager() {
 
       {/* Catalog of available services */}
       <Card>
-        <h2 className="font-semibold text-brand-dark">{t("addTitle")}</h2>
+        <h2 className="font-semibold text-brand">{t("addTitle")}</h2>
         <p className="mt-1 text-sm text-muted">{t("addDescription")}</p>
         <div className="mt-4 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {PROVIDERS.map((p) => {
@@ -187,7 +187,7 @@ export function ConnectionsManager() {
                   <span className="flex size-8 items-center justify-center rounded-lg bg-white text-brand shadow-sm">
                     <Icon className="size-4" />
                   </span>
-                  <span className="font-semibold text-brand-dark">{p.title}</span>
+                  <span className="font-semibold text-brand">{p.title}</span>
                   {conns.some((c) => c.type === p.type) && (
                     <Badge variant="success">{t("connectedBadge")}</Badge>
                   )}
@@ -240,7 +240,7 @@ export function ConnectionsManager() {
       {!loading && conns.length > 0 && (
         <Card>
           <div className="mb-3 flex flex-wrap items-center gap-3">
-            <h2 className="font-semibold text-brand-dark">{t("myConnections")}</h2>
+            <h2 className="font-semibold text-brand">{t("myConnections")}</h2>
             <div className="relative ml-auto min-w-[180px] flex-1 sm:max-w-xs">
               <Search className="pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-muted" />
               <Input

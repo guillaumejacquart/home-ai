@@ -79,7 +79,7 @@ export default function AccessSettingsPage() {
 
       {/* Personal access tokens */}
       <Card>
-        <h2 className="font-semibold text-brand-dark">{t("tokensTitle")}</h2>
+        <h2 className="font-semibold text-brand">{t("tokensTitle")}</h2>
         <p className="mt-1 text-sm text-muted">{t("tokensDescription")}</p>
 
         {createdToken && (
@@ -159,13 +159,13 @@ export default function AccessSettingsPage() {
       {canManageUsers && (
         <>
           <Card>
-            <h2 className="font-semibold text-brand-dark">{t("invitesTitle")}</h2>
+            <h2 className="font-semibold text-brand">{t("invitesTitle")}</h2>
             <div className="mt-4">
               <InviteManager />
             </div>
           </Card>
           <Card>
-            <h2 className="font-semibold text-brand-dark">{t("tabMembers")}</h2>
+            <h2 className="font-semibold text-brand">{t("tabMembers")}</h2>
             <div className="mt-4">
               <UsersAdmin />
             </div>

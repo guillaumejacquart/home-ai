@@ -144,7 +144,7 @@ export default function IntelligenceSettingsPage() {
 
       {/* Providers */}
       <Card>
-        <h2 className="font-semibold text-brand-dark">{t("providersTitle")}</h2>
+        <h2 className="font-semibold text-brand">{t("providersTitle")}</h2>
         <p className="mt-1 text-sm text-muted">{t("providersDescription")}</p>
         <div className="mt-4 grid gap-3 sm:grid-cols-2">
           {(data?.providers ?? []).map((p) => {
@@ -211,7 +211,7 @@ export default function IntelligenceSettingsPage() {
                       {testing === p.id ? "…" : t("test")}
                     </Button>
                     {result?.ok ? (
-                      <span className="text-sm font-medium text-success">
+                      <span className="text-sm font-medium text-ok">
                         {t("testOk", { latency: result.latencyMs ?? 0 })}
                       </span>
                     ) : result && !result.ok ? (
@@ -250,7 +250,7 @@ export default function IntelligenceSettingsPage() {
 
       {/* Default models */}
       <Card>
-        <h2 className="font-semibold text-brand-dark">{t("modelsTitle")}</h2>
+        <h2 className="font-semibold text-brand">{t("modelsTitle")}</h2>
         <p className="mt-1 text-sm text-muted">{t("modelsDescription")}</p>
         <form onSubmit={save} className="mt-4 space-y-4">
           <Field label={t("defaultProvider")}>

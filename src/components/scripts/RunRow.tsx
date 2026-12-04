@@ -57,7 +57,7 @@ export function RunRow({
         </Button>
       </div>
       {run.error && (
-        <pre className="mt-2 whitespace-pre-wrap rounded bg-danger-light p-2 text-xs text-danger">
+        <pre className="mt-2 whitespace-pre-wrap rounded bg-danger-soft p-2 text-xs text-danger">
           {run.error}
         </pre>
       )}

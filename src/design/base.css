@@ -1,0 +1,25 @@
+body {
+  background-color: var(--gj-canvas);
+  color: var(--gj-ink);
+  font-family: var(--gj-font-sans);
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.55;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--gj-font-brand);
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+::selection {
+  background: var(--gj-brand-soft);
+}
+
+:focus-visible {
+  outline: 2px solid var(--gj-ring);
+  outline-offset: 2px;
+}

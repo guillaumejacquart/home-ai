@@ -171,7 +171,7 @@ export function AppsList() {
       {/* Templates */}
       {visibleTemplates.length > 0 && (
         <section className="space-y-3">
-          <h2 className="flex items-center gap-2 text-sm font-semibold text-brand-dark">
+          <h2 className="flex items-center gap-2 text-sm font-semibold text-brand">
             <LayoutTemplate className="size-4" />
             {tTpl("sectionTitle")}
           </h2>
@@ -297,7 +297,7 @@ export function AppsList() {
               ) : null}
               <div className="flex flex-1 flex-col p-4">
                 <div className="mb-2 flex items-center justify-between gap-2">
-                  <Link href={`/apps/${app.id}`} className="truncate font-semibold text-brand group-hover:text-brand-dark">
+                  <Link href={`/apps/${app.id}`} className="truncate font-semibold text-brand group-hover:text-brand">
                     {app.name}
                   </Link>
                   <div className="flex shrink-0 items-center gap-1">

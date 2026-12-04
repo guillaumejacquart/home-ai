@@ -38,7 +38,7 @@ export function ToolPart({
   const isDenied = state === "output-denied";
 
   return (
-    <div className={`rounded-lg border ${isError ? "border-red-200 bg-red-50/60" : "border-brand/20 bg-brand-light/30"}`}>
+    <div className={`rounded-lg border ${isError ? "border-red-200 bg-red-50/60" : "border-brand/20 bg-brand-soft/30"}`}>
       <button
         type="button"
         onClick={() => setOpen((v) => !v)}

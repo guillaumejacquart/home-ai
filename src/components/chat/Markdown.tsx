@@ -89,7 +89,7 @@ const components: Components = {
         href={href}
         target="_blank"
         rel="noopener noreferrer"
-        className="text-brand underline hover:text-brand-dark"
+        className="text-brand underline hover:text-brand"
       >
         {children}
       </a>

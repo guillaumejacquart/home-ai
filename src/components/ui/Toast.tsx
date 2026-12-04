@@ -19,9 +19,9 @@ export function useToast() {
 }
 
 const STYLES: Record<ToastVariant, string> = {
-  success: "border-success bg-success-light text-success",
-  danger: "border-danger bg-danger-light text-danger",
-  info: "border-brand bg-brand-light text-brand-dark",
+  success: "border-ok bg-ok-soft text-ok",
+  danger: "border-danger bg-danger-soft text-danger",
+  info: "border-brand bg-brand-soft text-brand",
 };
 
 const ICONS: Record<ToastVariant, typeof CheckCircle2> = {

@@ -110,7 +110,7 @@ export default function MemorySettingsPage() {
       {error && <Alert>{error}</Alert>}
 
       <Card>
-        <h2 className="font-semibold text-brand-dark">{t("memoryTitle")}</h2>
+        <h2 className="font-semibold text-brand">{t("memoryTitle")}</h2>
         <p className="mt-1 text-sm text-muted">{t("memoryDescription")}</p>
 
         <form onSubmit={handleCreate} className="mt-4 flex flex-col gap-2 sm:flex-row sm:items-end">
@@ -185,7 +185,7 @@ export default function MemorySettingsPage() {
                           {t(`memorySource${capitalize(m.source)}` as never)}
                         </span>
                         {m.pinned && (
-                          <span className="text-xs font-medium text-success">
+                          <span className="text-xs font-medium text-ok">
                             · {t("memoryPinned")}
                           </span>
                         )}

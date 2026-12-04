@@ -166,7 +166,7 @@ export function ChatView({
               key={s}
               type="button"
               onClick={() => send(s)}
-              className="rounded-full border border-line bg-white px-3 py-1 text-xs text-ink hover:bg-brand-light"
+              className="rounded-full border border-line bg-white px-3 py-1 text-xs text-ink hover:bg-brand-soft"
             >
               {s}
             </button>
@@ -212,7 +212,7 @@ export function ChatView({
 function EmptyState({ scope }: { scope?: AgentScope | null }) {
   return (
     <div className="flex flex-col items-center justify-center gap-3 py-12 text-center">
-      <span className="flex size-14 items-center justify-center rounded-2xl bg-gradient-to-br from-brand to-accent text-white shadow-sm">
+      <span className="flex size-14 items-center justify-center rounded-2xl bg-gradient-to-br from-brand to-brand text-white shadow-sm">
         <Bot className="size-7" />
       </span>
       <h2 className="text-lg font-semibold text-ink">Comment puis-je vous aider ?</h2>
@@ -252,8 +252,8 @@ function UserMessage({ message }: { message: UIMessage }) {
     const body = text.includes(":\n") ? text.slice(text.indexOf(":\n") + 2) : text;
     return (
       <div className="flex justify-end">
-        <details className="max-w-[80%] rounded-2xl border border-brand/20 bg-brand-light px-3 py-2 text-sm shadow-sm">
-          <summary className="flex cursor-pointer list-none items-center gap-2 text-sm font-medium text-brand-dark">
+        <details className="max-w-[80%] rounded-2xl border border-brand/20 bg-brand-soft px-3 py-2 text-sm shadow-sm">
+          <summary className="flex cursor-pointer list-none items-center gap-2 text-sm font-medium text-brand">
             <span className="inline-flex size-5 items-center justify-center rounded-full bg-brand text-[10px] text-white">
               ✓
             </span>

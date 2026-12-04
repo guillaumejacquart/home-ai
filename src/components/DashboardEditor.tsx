@@ -288,7 +288,7 @@ export function DashboardEditor({ dashboardId }: { dashboardId: string }) {
           <div className="flex gap-2">
             <Link
               href={`/d/${dash.slug}`}
-              className="rounded-lg border border-line bg-white px-3 py-1.5 text-sm font-medium hover:bg-brand-light/50"
+              className="rounded-lg border border-line bg-white px-3 py-1.5 text-sm font-medium hover:bg-brand-soft/50"
             >
               <ExternalLink className="mr-1.5 inline size-4" /> {t("view")}
             </Link>
@@ -428,8 +428,8 @@ export function DashboardEditor({ dashboardId }: { dashboardId: string }) {
                         className="relative overflow-hidden rounded-lg border border-line bg-card shadow-card"
                       >
                         <div className="flex h-full flex-col">
-                          <div className="drag-handle flex cursor-move items-center justify-between gap-2 border-b border-line bg-brand-light/30 px-2 py-1.5">
-                            <span className="truncate text-xs font-semibold text-brand-dark">{title}</span>
+                          <div className="drag-handle flex cursor-move items-center justify-between gap-2 border-b border-line bg-brand-soft/30 px-2 py-1.5">
+                            <span className="truncate text-xs font-semibold text-brand">{title}</span>
                             <div className="flex shrink-0 items-center gap-1">
                               {app && (
                                 <Link
@@ -484,7 +484,7 @@ export function DashboardEditor({ dashboardId }: { dashboardId: string }) {
                     <h3 className="font-semibold">{t("addApp")}</h3>
                     <button
                       onClick={() => setShowPicker(false)}
-                      className="rounded-lg px-2 py-1 text-sm text-muted hover:bg-brand-light"
+                      className="rounded-lg px-2 py-1 text-sm text-muted hover:bg-brand-soft"
                     >
                       {tCommon("close")}
                     </button>

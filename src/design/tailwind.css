@@ -1,0 +1,39 @@
+@import "./primitives.css";
+
+@theme inline {
+  --color-brand: var(--gj-brand);
+  --color-brand-hover: var(--gj-brand-hover);
+  --color-brand-soft: var(--gj-brand-soft);
+  --color-brand-ink: var(--gj-brand-ink);
+
+  --color-accent: var(--gj-accent);
+  --color-accent-deep: var(--gj-accent-deep);
+
+  --color-canvas: var(--gj-canvas);
+  --color-surface: var(--gj-surface);
+  --color-card: var(--gj-card);
+  --color-elevated: var(--gj-elevated);
+  --color-line: var(--gj-line);
+
+  --color-ink: var(--gj-ink);
+  --color-muted: var(--gj-muted);
+  --color-faint: var(--gj-faint);
+  --color-on-image: var(--gj-on-image);
+
+  --color-ring: var(--gj-ring);
+
+  --color-ok: var(--gj-ok);
+  --color-ok-soft: var(--gj-ok-soft);
+  --color-warn: var(--gj-warn);
+  --color-warn-soft: var(--gj-warn-soft);
+  --color-danger: var(--gj-danger);
+  --color-danger-soft: var(--gj-danger-soft);
+
+  --font-sans: var(--gj-font-sans);
+  --font-brand: var(--gj-font-brand);
+
+  --radius-card: var(--gj-radius);
+
+  --shadow-card: var(--gj-shadow-card);
+  --shadow-card-hover: var(--gj-shadow-card-hover);
+}

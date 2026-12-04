@@ -42,7 +42,7 @@ function methodIcon(method: string) {
 
 function StatusIcon({ status }: { status: "success" | "error" }) {
   return status === "success" ? (
-    <CheckCircle2 className="size-3.5 text-success" />
+    <CheckCircle2 className="size-3.5 text-ok" />
   ) : (
     <XCircle className="size-3.5 text-danger" />
   );
@@ -80,7 +80,7 @@ function CallRow({ span }: { span: FlowSpan }) {
     <div className="flex flex-col rounded-md border border-line bg-white px-3 py-2">
       <div className="flex items-center gap-2">
         <StatusIcon status={span.status} />
-        <span className="inline-flex items-center gap-1.5 font-mono text-xs font-medium text-brand-dark">
+        <span className="inline-flex items-center gap-1.5 font-mono text-xs font-medium text-brand">
           {methodIcon(span.method ?? "")}
           {span.method}
         </span>
@@ -92,7 +92,7 @@ function CallRow({ span }: { span: FlowSpan }) {
         )}
       </div>
       {span.status === "error" && span.error && (
-        <pre className="mt-1 whitespace-pre-wrap rounded bg-danger-light p-2 text-xs text-danger">
+        <pre className="mt-1 whitespace-pre-wrap rounded bg-danger-soft p-2 text-xs text-danger">
           {span.error}
         </pre>
       )}
@@ -117,11 +117,11 @@ function StepPhaseCard({ node, index }: { node: FlowNode; index: number }) {
     <div
       className={`flex w-full flex-col overflow-hidden rounded-xl border bg-white shadow-sm ${isError ? "border-danger/40" : "border-line"}`}
     >
-      <div className={`flex items-center gap-2 border-b px-3 py-2 ${isError ? "bg-danger-light/60" : "bg-canvas"}`}>
+      <div className={`flex items-center gap-2 border-b px-3 py-2 ${isError ? "bg-danger-soft/60" : "bg-canvas"}`}>
         <span className={`flex size-6 shrink-0 items-center justify-center rounded-full text-xs font-bold text-white ${isError ? "bg-danger" : "bg-brand"}`}>
           {index + 1}
         </span>
-        <span className="truncate text-sm font-semibold text-brand-dark" title={node.label ?? undefined}>
+        <span className="truncate text-sm font-semibold text-brand" title={node.label ?? undefined}>
           {node.label ?? t("step")}
         </span>
         <Badge variant={isError ? "danger" : "success"} className="shrink-0">
@@ -130,7 +130,7 @@ function StepPhaseCard({ node, index }: { node: FlowNode; index: number }) {
         <span className="ml-auto shrink-0 text-xs text-muted">{formatDuration(node.durationMs)}</span>
       </div>
       {node.error && (
-        <pre className="mx-2 mt-2 whitespace-pre-wrap rounded bg-danger-light p-2 text-xs text-danger">
+        <pre className="mx-2 mt-2 whitespace-pre-wrap rounded bg-danger-soft p-2 text-xs text-danger">
           {node.error}
         </pre>
       )}
@@ -149,10 +149,10 @@ function CallPhaseCard({ span, index }: { span: FlowSpan; index: number }) {
   return (
     <div className="w-full rounded-xl border border-line bg-white shadow-sm">
       <div className="flex items-center gap-2 border-b bg-canvas px-3 py-2">
-        <span className="flex size-6 shrink-0 items-center justify-center rounded-full bg-neutral-light text-xs font-bold text-neutral">
+        <span className="flex size-6 shrink-0 items-center justify-center rounded-full bg-surface text-xs font-bold text-muted">
           {index + 1}
         </span>
-        <span className="truncate font-mono text-xs font-medium text-brand-dark">{span.method}</span>
+        <span className="truncate font-mono text-xs font-medium text-brand">{span.method}</span>
       </div>
       <div className="p-2">
         <CallRow span={span} />
@@ -165,7 +165,7 @@ function LogPhaseCard({ span, index }: { span: FlowSpan; index: number }) {
   return (
     <div className="w-full rounded-xl border border-dashed border-line bg-white px-3 py-3 shadow-sm">
       <div className="mb-1 flex items-center gap-2">
-        <span className="flex size-6 shrink-0 items-center justify-center rounded-full bg-neutral-light text-xs font-bold text-neutral">
+        <span className="flex size-6 shrink-0 items-center justify-center rounded-full bg-surface text-xs font-bold text-muted">
           {index + 1}
         </span>
         <span className="text-xs font-medium text-muted">log</span>
@@ -187,14 +187,14 @@ function SpanNode({ node }: { node: FlowNode }) {
     return (
       <div className="rounded-lg border border-line bg-canvas px-2 py-2">
         <div className="mb-1 flex items-center gap-2">
-          <span className="rounded-full bg-brand-light px-2 py-0.5 text-xs font-semibold text-brand-dark">
+          <span className="rounded-full bg-brand-soft px-2 py-0.5 text-xs font-semibold text-brand">
             {node.label ?? "Étape"}
           </span>
           <Badge variant={node.status === "success" ? "success" : "danger"}>{node.status}</Badge>
           <span className="ml-auto text-xs text-muted">{formatDuration(node.durationMs)}</span>
         </div>
         {node.error && (
-          <pre className="mb-1 whitespace-pre-wrap rounded bg-danger-light p-1.5 text-xs text-danger">
+          <pre className="mb-1 whitespace-pre-wrap rounded bg-danger-soft p-1.5 text-xs text-danger">
             {node.error}
           </pre>
         )}

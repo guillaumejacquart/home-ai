@@ -68,7 +68,7 @@ export default function GeneralSettingsPage() {
 
       {/* Langue de l'interface */}
       <Card>
-        <h2 className="font-semibold text-brand-dark">{t("languageTitle")}</h2>
+        <h2 className="font-semibold text-brand">{t("languageTitle")}</h2>
         <p className="mt-1 text-sm text-muted">{t("languageDescription")}</p>
         <div className="mt-4 max-w-xs">
           <Field label={t("languageLabel")}>
@@ -86,7 +86,7 @@ export default function GeneralSettingsPage() {
 
       {/* Brief quotidien */}
       <Card>
-        <h2 className="font-semibold text-brand-dark">{t("briefTitle")}</h2>
+        <h2 className="font-semibold text-brand">{t("briefTitle")}</h2>
         <p className="mt-1 text-sm text-muted">{t("briefDescription")}</p>
         <div className="mt-4 space-y-4">
           <label className="flex items-center gap-2">

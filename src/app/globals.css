@@ -1,47 +1,7 @@
 @import "tailwindcss";
+@import "../design/tailwind.css";
+@import "../design/base.css";
 
-/*
- * Tailwind v4 theme for home-ai (a mini "Lovable for the family").
- * Uses the shared personal visual identity (perso/AGENTS.md): brand purple,
- * Rubik headings, Public Sans body. No ad hoc brand colors in components.
- */
-@theme {
-  --color-brand: #7611a6;
-  --color-brand-light: #f3e8fa;
-  --color-brand-dark: #5d0d84;
-
-  --color-accent: #c561f6;
-  --color-accent-light: #f8f0fd;
-
-  --color-success: #059669;
-  --color-success-light: #ecfdf5;
-
-  --color-danger: #dc2626;
-  --color-danger-light: #fef2f2;
-
-  --color-neutral: #475569;
-  --color-neutral-light: #f1f5f9;
-
-  --color-canvas: #f8fafc;
-  --color-card: #ffffff;
-  --color-line: #e2e8f0;
-  --color-ink: #0f172a;
-  --color-muted: #64748b;
-
-  --font-sans: var(--font-public-sans), "Segoe UI", system-ui, -apple-system, sans-serif;
-  --font-brand: var(--font-rubik), "Segoe UI", system-ui, -apple-system, sans-serif;
-
-  --radius-card: 0.75rem;
-
-  --shadow-card:
-    0 1px 2px rgb(15 23 42 / 0.04),
-    0 1px 3px rgb(15 23 42 / 0.06);
-  --shadow-card-hover:
-    0 4px 6px -1px rgb(15 23 42 / 0.06),
-    0 12px 24px -6px rgb(15 23 42 / 0.14);
-}
-
-/* Table grids: keep the resize handle visible above the iframes */
 .react-grid-item .react-resizable-handle {
   position: absolute;
   right: 0;
@@ -76,7 +36,4 @@ body {
       transparent 55%
     ),
     var(--color-canvas);
-  color: var(--color-ink);
-  font-family: var(--font-sans);
-  line-height: 1.55;
 }

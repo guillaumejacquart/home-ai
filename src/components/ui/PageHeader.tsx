@@ -17,10 +17,10 @@ export function PageHeader({
     <div className="flex flex-wrap items-center justify-between gap-4">
       <div>
         <div className="flex items-center gap-3">
-          <h1 className="text-2xl font-bold tracking-tight text-brand-dark">{title}</h1>
+          <h1 className="text-2xl font-bold tracking-tight text-brand">{title}</h1>
           {badge}
           {count != null && (
-            <span className="rounded-full bg-brand-light px-2 py-0.5 text-xs font-semibold text-brand-dark">
+            <span className="rounded-full bg-brand-soft px-2 py-0.5 text-xs font-semibold text-brand">
               {count}
             </span>
           )}

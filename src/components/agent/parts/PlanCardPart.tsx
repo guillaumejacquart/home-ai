@@ -53,7 +53,7 @@ export function PlanCardPart({
 }) {
   if (state !== "output-available") {
     return (
-      <div className="flex items-center gap-2 rounded-lg border border-accent/40 bg-accent-light/40 px-3 py-2 text-xs text-muted">
+      <div className="flex items-center gap-2 rounded-lg border border-brand/40 bg-brand-soft/40 px-3 py-2 text-xs text-muted">
         <Loader2 className="size-3.5 animate-spin" />
         Préparation du plan…
       </div>
@@ -102,13 +102,13 @@ function PlanCard({
   }
 
   return (
-    <div className="rounded-xl border border-accent bg-accent-light p-3">
+    <div className="rounded-xl border border-brand bg-brand-soft p-3">
       <div className="flex items-center gap-2">
-        <span className="flex size-7 items-center justify-center rounded-lg bg-white text-accent shadow-sm">
+        <span className="flex size-7 items-center justify-center rounded-lg bg-white text-brand shadow-sm">
           <Pencil className="size-3.5" />
         </span>
         <div className="min-w-0 flex-1">
-          <p className="text-sm font-semibold text-accent">Plan proposé</p>
+          <p className="text-sm font-semibold text-brand">Plan proposé</p>
           <p className="text-xs text-muted">Relis, modifie si besoin, puis lance la génération.</p>
         </div>
         {applied && (
@@ -117,7 +117,7 @@ function PlanCard({
           </span>
         )}
         {sent && !applied && (
-          <span className="inline-flex items-center gap-1 rounded-full bg-brand-light px-2 py-0.5 text-xs font-medium text-brand-dark">
+          <span className="inline-flex items-center gap-1 rounded-full bg-brand-soft px-2 py-0.5 text-xs font-medium text-brand">
             <Sparkles className="size-3" /> envoyé
           </span>
         )}

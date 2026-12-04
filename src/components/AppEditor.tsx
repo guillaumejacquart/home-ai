@@ -90,7 +90,7 @@ function AppUsageCard({ appId }: { appId: string }) {
   };
   return (
     <Card>
-      <h3 className="font-semibold text-brand-dark">{t("usageAppTitle")}</h3>
+      <h3 className="font-semibold text-brand">{t("usageAppTitle")}</h3>
       <div className="mt-2 grid grid-cols-2 gap-3 text-sm">
         <div>
           <p className="text-xs text-muted">{t("usageMonth")}</p>
@@ -254,7 +254,7 @@ export function AppEditor({ appId }: { appId: string }) {
 
   return (
     <div className="space-y-4">
-      <Link href="/apps" className="inline-block text-sm text-muted hover:text-brand-dark">
+      <Link href="/apps" className="inline-block text-sm text-muted hover:text-brand">
         {tApps("backToList")}
       </Link>
       <PageHeader
@@ -268,7 +268,7 @@ export function AppEditor({ appId }: { appId: string }) {
           app.hasUi ? (
             <Link
               href={`/a/${app.slug}`}
-              className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:text-brand-dark"
+              className="inline-flex items-center gap-1.5 text-sm font-semibold text-brand hover:text-brand"
             >
               <ExternalLink className="size-4" />
               {t("openApp", { slug: app.slug })}
@@ -298,7 +298,7 @@ export function AppEditor({ appId }: { appId: string }) {
 
           <Card className="overflow-hidden p-0">
             <div className="flex items-center justify-between border-b border-line px-4 py-2">
-              <span className="text-sm font-semibold text-brand-dark">{t("previewTitle")}</span>
+              <span className="text-sm font-semibold text-brand">{t("previewTitle")}</span>
               {doc && currentVersion ? (
                 <span className="text-xs text-muted">{t("previewVersion", { version: currentVersion.version })}</span>
               ) : (
@@ -326,7 +326,7 @@ export function AppEditor({ appId }: { appId: string }) {
       {tab === "versions" && (
         <TabPanel id="versions" className="max-w-3xl">
           <div className="mb-4">
-            <h2 className="text-lg font-semibold text-brand-dark">{t("versionsTitle")}</h2>
+            <h2 className="text-lg font-semibold text-brand">{t("versionsTitle")}</h2>
             <p className="text-sm text-muted">{t("versionsDescription")}</p>
           </div>
 
@@ -342,7 +342,7 @@ export function AppEditor({ appId }: { appId: string }) {
                   key={v.id}
                   className={`relative flex gap-4 rounded-xl border p-4 transition ${
                     isCurrent
-                      ? "border-brand bg-brand-light"
+                      ? "border-brand bg-brand-soft"
                       : "border-line bg-card hover:border-brand/50"
                   }`}
                 >
@@ -396,7 +396,7 @@ export function AppEditor({ appId }: { appId: string }) {
       {tab === "params" && (
         <TabPanel id="params" className="max-w-2xl space-y-4">
           <Card>
-            <h3 className="mb-3 font-semibold text-brand-dark">{t("settingsTitle")}</h3>
+            <h3 className="mb-3 font-semibold text-brand">{t("settingsTitle")}</h3>
 
             <div className="mb-4 rounded-lg border border-line bg-canvas p-4 text-sm">
               <div className="flex flex-wrap items-center gap-2">
@@ -463,7 +463,7 @@ export function AppEditor({ appId }: { appId: string }) {
 
           <AppUsageCard appId={app.id} />
 
-          <div className="rounded-xl border border-danger bg-danger-light p-4">
+          <div className="rounded-xl border border-danger bg-danger-soft p-4">
             <h3 className="font-semibold text-danger">{t("dangerZone")}</h3>
             <p className="mt-1 text-sm text-danger">{t("dangerDescription")}</p>
             <div className="mt-3">

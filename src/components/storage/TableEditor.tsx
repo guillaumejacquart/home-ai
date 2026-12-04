@@ -286,7 +286,7 @@ export function TableEditor({ draft, schema, onChange }: TableEditorProps) {
         <div className="group flex items-center gap-1">
           <button
             type="button"
-            className="flex items-center gap-1 whitespace-nowrap font-semibold text-brand-dark hover:text-brand"
+            className="flex items-center gap-1 whitespace-nowrap font-semibold text-brand hover:text-brand"
             onClick={() =>
               setSorting((s) =>
                 s[0]?.id === col && s[0].desc

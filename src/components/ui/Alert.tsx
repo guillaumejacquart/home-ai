@@ -3,9 +3,9 @@ import type { ReactNode } from "react";
 export type AlertVariant = "danger" | "success" | "info";
 
 const VARIANTS: Record<AlertVariant, string> = {
-  danger: "border-danger bg-danger-light text-danger",
-  success: "border-success bg-success-light text-success",
-  info: "border-brand bg-brand-light text-brand-dark",
+  danger: "border-danger bg-danger-soft text-danger",
+  success: "border-ok bg-ok-soft text-ok",
+  info: "border-brand bg-brand-soft text-brand",
 };
 
 /**

@@ -32,12 +32,12 @@ function StatCard({
   return (
     <Link href={href}>
       <Card interactive className="group flex items-center gap-4">
-        <span className="flex size-11 shrink-0 items-center justify-center rounded-lg bg-brand-light text-brand-dark transition group-hover:bg-gradient-to-br group-hover:from-brand group-hover:to-accent group-hover:text-white">
+        <span className="flex size-11 shrink-0 items-center justify-center rounded-lg bg-brand-soft text-brand transition group-hover:bg-gradient-to-br group-hover:from-brand group-hover:to-brand group-hover:text-white">
           <Icon className="size-5" />
         </span>
         <div className="min-w-0">
           <p className="text-2xl font-bold leading-tight text-ink">{value}</p>
-          <p className="text-sm font-medium text-brand group-hover:text-brand-dark">
+          <p className="text-sm font-medium text-brand group-hover:text-brand">
             {label}
           </p>
           {hint && <p className="text-xs text-muted">{hint}</p>}
@@ -73,14 +73,14 @@ export default async function DashboardPage() {
             <div className="flex flex-wrap justify-center gap-2">
               <Link
                 href="/connections"
-                className="inline-flex items-center gap-1.5 rounded-lg bg-brand px-4 py-2 font-semibold text-white shadow-sm transition hover:bg-brand-dark"
+                className="inline-flex items-center gap-1.5 rounded-lg bg-brand px-4 py-2 font-semibold text-white shadow-sm transition hover:bg-brand"
               >
                 <PlugZap className="size-4" />
                 {t("connectService")}
               </Link>
               <Link
                 href="/apps"
-                className="inline-flex items-center gap-1.5 rounded-lg border border-brand px-4 py-2 font-semibold text-brand transition hover:bg-brand-light"
+                className="inline-flex items-center gap-1.5 rounded-lg border border-brand px-4 py-2 font-semibold text-brand transition hover:bg-brand-soft"
               >
                 <Puzzle className="size-4" />
                 {t("createApp")}
@@ -116,7 +116,7 @@ export default async function DashboardPage() {
 
           {/* Things needing action */}
           <section className="space-y-3">
-            <h2 className="text-lg font-semibold text-brand-dark">{t("watchlist")}</h2>
+            <h2 className="text-lg font-semibold text-brand">{t("watchlist")}</h2>
 
             {allClear && (
               <Alert variant="success">
@@ -137,12 +137,12 @@ export default async function DashboardPage() {
                   {failingScripts.map((c) => (
                     <li
                       key={c.id}
-                      className="rounded-lg border border-danger/40 bg-danger-light/50 px-3 py-2"
+                      className="rounded-lg border border-danger/40 bg-danger-soft/50 px-3 py-2"
                     >
                       <div className="flex flex-wrap items-center gap-2">
                         <Link
                           href={`/scripts#${c.id}`}
-                          className="font-medium text-ink hover:text-brand-dark hover:underline"
+                          className="font-medium text-ink hover:text-brand hover:underline"
                         >
                           {c.name}
                         </Link>
@@ -172,7 +172,7 @@ export default async function DashboardPage() {
                   {brokenConnections.map((c) => (
                     <li
                       key={c.id}
-                      className="flex flex-wrap items-center gap-2 rounded-lg border border-danger/40 bg-danger-light/50 px-3 py-2"
+                      className="flex flex-wrap items-center gap-2 rounded-lg border border-danger/40 bg-danger-soft/50 px-3 py-2"
                     >
                       <span className="font-medium text-ink">{c.label}</span>
                       <Badge variant={c.status === "expired" ? "neutral" : "danger"}>
@@ -185,7 +185,7 @@ export default async function DashboardPage() {
                       )}
                       <Link
                         href="/connections"
-                        className="ml-auto text-sm font-semibold text-brand hover:text-brand-dark"
+                        className="ml-auto text-sm font-semibold text-brand hover:text-brand"
                       >
                         {t("fix")}
                       </Link>
@@ -200,10 +200,10 @@ export default async function DashboardPage() {
             {/* Recent apps */}
             <Card>
               <div className="flex items-center justify-between">
-                <h2 className="font-semibold text-brand-dark">{t("recentApps")}</h2>
+                <h2 className="font-semibold text-brand">{t("recentApps")}</h2>
                 <Link
                   href="/apps"
-                  className="inline-flex items-center gap-1 text-sm font-semibold text-brand hover:text-brand-dark"
+                  className="inline-flex items-center gap-1 text-sm font-semibold text-brand hover:text-brand"
                 >
                   {t("allApps")}
                   <ArrowRight className="size-3.5" />
@@ -215,13 +215,13 @@ export default async function DashboardPage() {
                 <ul className="mt-3 divide-y divide-line">
                   {recentApps.map((a) => (
                     <li key={a.id} className="flex items-center gap-3 py-2.5">
-                      <span className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-brand-light text-brand-dark">
+                      <span className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-brand-soft text-brand">
                         {a.hasUi ? <Puzzle className="size-4" /> : <Clock className="size-4" />}
                       </span>
                       <div className="min-w-0 flex-1">
                         <Link
                           href={`/apps/${a.id}`}
-                          className="block truncate font-medium text-ink hover:text-brand-dark hover:underline"
+                          className="block truncate font-medium text-ink hover:text-brand hover:underline"
                         >
                           {a.name}
                         </Link>
@@ -232,7 +232,7 @@ export default async function DashboardPage() {
                       {a.hasUi && (
                         <Link
                           href={`/a/${a.slug}`}
-                          className="shrink-0 text-sm font-semibold text-brand hover:text-brand-dark"
+                          className="shrink-0 text-sm font-semibold text-brand hover:text-brand"
                         >
                           {t("open")}
                         </Link>
@@ -246,10 +246,10 @@ export default async function DashboardPage() {
             {/* Upcoming runs */}
             <Card>
               <div className="flex items-center justify-between">
-                <h2 className="font-semibold text-brand-dark">{t("upcomingRuns")}</h2>
+                <h2 className="font-semibold text-brand">{t("upcomingRuns")}</h2>
                 <Link
                   href="/scripts"
-                  className="inline-flex items-center gap-1 text-sm font-semibold text-brand hover:text-brand-dark"
+                  className="inline-flex items-center gap-1 text-sm font-semibold text-brand hover:text-brand"
                 >
                   {t("allScripts")}
                   <ArrowRight className="size-3.5" />
@@ -261,13 +261,13 @@ export default async function DashboardPage() {
                 <ul className="mt-3 divide-y divide-line">
                   {upcomingScripts.map((c) => (
                     <li key={c.id} className="flex items-center gap-3 py-2.5">
-                      <span className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-brand-light text-brand-dark">
+                      <span className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-brand-soft text-brand">
                         <CalendarClock className="size-4" />
                       </span>
                       <div className="min-w-0 flex-1">
                         <Link
                           href={`/scripts#${c.id}`}
-                          className="block truncate font-medium text-ink hover:text-brand-dark hover:underline"
+                          className="block truncate font-medium text-ink hover:text-brand hover:underline"
                         >
                           {c.name}
                         </Link>

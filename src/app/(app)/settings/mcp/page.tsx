@@ -119,7 +119,7 @@ export default function McpSettingsPage() {
     <TabPanel id="mcp" className="space-y-8">
       {/* URL + connexion */}
       <Card>
-        <h2 className="font-semibold text-brand-dark">{t("mcpTitle")}</h2>
+        <h2 className="font-semibold text-brand">{t("mcpTitle")}</h2>
         <p className="mt-1 text-sm text-muted">{t("mcpDescription")}</p>
 
         <div className="mt-4 space-y-3">
@@ -159,7 +159,7 @@ export default function McpSettingsPage() {
       <Card>
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
-            <h3 className="font-semibold text-brand-dark">{t("mcpToolsTitle")}</h3>
+            <h3 className="font-semibold text-brand">{t("mcpToolsTitle")}</h3>
             <p className="text-xs text-muted">
               {toolsData ? t("mcpToolsCount", { total: toolsData.counts.total, registry: toolsData.counts.registry, manifest: toolsData.counts.manifest }) : t("mcpToolsDescription")}
             </p>
@@ -251,7 +251,7 @@ export default function McpSettingsPage() {
       <Card>
         <div className="flex items-center justify-between">
           <div>
-            <h3 className="font-semibold text-brand-dark">{t("mcpCallsTitle")}</h3>
+            <h3 className="font-semibold text-brand">{t("mcpCallsTitle")}</h3>
             <p className="text-xs text-muted">{t("mcpCallsDescription")}</p>
           </div>
           <Button size="sm" variant="ghost" onClick={() => void loadCalls()}>

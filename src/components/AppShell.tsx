@@ -93,8 +93,8 @@ function NavDropdown({
         onClick={onNavigate}
         className={`flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand/30 ${
           active
-            ? "bg-brand-light text-brand-dark"
-            : "text-muted hover:bg-brand-light/70 hover:text-ink"
+            ? "bg-brand-soft text-brand"
+            : "text-muted hover:bg-brand-soft/70 hover:text-ink"
         }`}
       >
         <Icon className="size-4" />
@@ -121,8 +121,8 @@ function NavDropdown({
         onClick={() => setOpen((o) => !o)}
         className={`flex items-center gap-1 rounded-lg px-3 py-1.5 text-sm font-medium transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand/30 ${
           groupActive || open
-            ? "bg-brand-light text-brand-dark"
-            : "text-muted hover:bg-brand-light/70 hover:text-ink"
+            ? "bg-brand-soft text-brand"
+            : "text-muted hover:bg-brand-soft/70 hover:text-ink"
         }`}
       >
         {label}
@@ -149,8 +149,8 @@ function NavDropdown({
                 }}
                 className={`flex items-center gap-2 rounded-lg px-3 py-2 text-sm font-medium transition ${
                   active
-                    ? "bg-brand-light text-brand-dark"
-                    : "text-muted hover:bg-brand-light/70 hover:text-ink"
+                    ? "bg-brand-soft text-brand"
+                    : "text-muted hover:bg-brand-soft/70 hover:text-ink"
                 }`}
               >
                 <Icon className="size-4" />
@@ -238,10 +238,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
           <nav className="sticky top-0 z-20 border-b border-line bg-white/80 backdrop-blur-md">
             <div className="mx-auto flex max-w-6xl items-center gap-4 px-4 py-3 sm:px-6 md:gap-6">
               <Link href="/" className="flex shrink-0 items-center gap-2.5">
-                <span className="flex size-8 items-center justify-center rounded-lg bg-gradient-to-br from-brand to-accent text-white shadow-sm">
+                <span className="flex size-8 items-center justify-center rounded-lg bg-gradient-to-br from-brand to-brand text-white shadow-sm">
                   <Sparkles className="size-4" />
                 </span>
-                <span className="font-bold tracking-tight text-brand-dark">
+                <span className="font-bold tracking-tight text-brand">
                   Home&nbsp;AI
                 </span>
               </Link>
@@ -355,8 +355,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                             onClick={() => setMenuOpen(false)}
                             className={`flex items-center gap-2.5 rounded-lg px-3 py-2.5 text-sm font-medium transition ${
                               active
-                                ? "bg-brand-light text-brand-dark"
-                                : "text-muted hover:bg-brand-light/70 hover:text-ink"
+                                ? "bg-brand-soft text-brand"
+                                : "text-muted hover:bg-brand-soft/70 hover:text-ink"
                             }`}
                           >
                             <Icon className="size-4" />
@@ -369,7 +369,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
                   <Link
                     href="/docs"
                     onClick={() => setMenuOpen(false)}
-                    className="flex items-center gap-2.5 rounded-lg px-3 py-2.5 text-sm font-medium text-muted transition hover:bg-brand-light/70 hover:text-ink"
+                    className="flex items-center gap-2.5 rounded-lg px-3 py-2.5 text-sm font-medium text-muted transition hover:bg-brand-soft/70 hover:text-ink"
                   >
                     <BookOpen className="size-4" />
                     Docs

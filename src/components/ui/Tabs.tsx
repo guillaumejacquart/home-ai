@@ -76,12 +76,12 @@ export function Tabs<T extends string>({
                 ? `rounded-md px-3 py-1.5 ${
                     active
                       ? "bg-brand text-white shadow-sm"
-                      : "text-muted hover:bg-brand-light hover:text-brand-dark"
+                      : "text-muted hover:bg-brand-soft hover:text-brand"
                   }`
                 : `-mb-px rounded-t-lg border-b-2 px-4 py-2 ${
                     active
-                      ? "border-brand text-brand-dark"
-                      : "border-transparent text-muted hover:bg-brand-light"
+                      ? "border-brand text-brand"
+                      : "border-transparent text-muted hover:bg-brand-soft"
                   }`
             }`}
           >

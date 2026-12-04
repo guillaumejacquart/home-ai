@@ -86,7 +86,7 @@ export function DashboardViewer({
           <Link href="/dashboards" className="text-sm text-brand hover:underline">
             {t("backToList")}
           </Link>
-          <h1 className="text-xl font-bold text-brand-dark">{dashboardName}</h1>
+          <h1 className="text-xl font-bold text-brand">{dashboardName}</h1>
         </div>
         <div className="flex flex-col items-center justify-center gap-2 rounded-card border border-dashed border-line bg-white py-16 text-sm text-muted">
           <Grid3X3 className="size-8 opacity-40" />
@@ -109,10 +109,10 @@ export function DashboardViewer({
     <div className="min-h-screen">
       <header className="sticky top-0 z-10 border-b border-line bg-white/80 backdrop-blur">
         <div className="mx-auto flex max-w-6xl items-center gap-3 px-4 py-3 sm:px-6">
-          <Link href="/dashboards" className="text-sm text-muted hover:text-brand-dark">
+          <Link href="/dashboards" className="text-sm text-muted hover:text-brand">
             {t("backToList")}
           </Link>
-          <h1 className="truncate font-bold text-brand-dark">{dashboardName}</h1>
+          <h1 className="truncate font-bold text-brand">{dashboardName}</h1>
           <span className="text-xs text-muted">/d/{slug}</span>
           <Link href={`/dashboards`} className="ml-auto text-sm text-brand hover:underline">
             {t("edit")}
@@ -135,8 +135,8 @@ export function DashboardViewer({
           {widgets.map((w) => (
             <div key={w.widgetId} className="relative overflow-hidden rounded-lg border border-line bg-card shadow-card">
               <div className="flex h-full flex-col">
-                <div className="flex items-center justify-between gap-2 border-b border-line bg-brand-light/30 px-2 py-1.5">
-                  <span className="truncate text-xs font-semibold text-brand-dark">{w.title}</span>
+                <div className="flex items-center justify-between gap-2 border-b border-line bg-brand-soft/30 px-2 py-1.5">
+                  <span className="truncate text-xs font-semibold text-brand">{w.title}</span>
                   <Link href={`/a/${w.slug}`} target="_blank" className="rounded p-1 hover:bg-white" title={t("openApp")}>
                     <ExternalLink className="size-3.5" />
                   </Link>

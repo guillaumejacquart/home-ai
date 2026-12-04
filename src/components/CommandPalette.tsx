@@ -261,7 +261,7 @@ export function CommandPalette({
                           type="button"
                           onClick={() => handleNavigate(item)}
                           onMouseEnter={() => setActiveIndex(globalIndex)}
-                          className={`flex w-full items-center gap-3 rounded-lg px-3 py-2 text-left transition ${active ? "bg-brand-light text-brand-dark" : "text-ink hover:bg-canvas"}`}
+                          className={`flex w-full items-center gap-3 rounded-lg px-3 py-2 text-left transition ${active ? "bg-brand-soft text-brand" : "text-ink hover:bg-canvas"}`}
                         >
                           <span className={`flex size-7 shrink-0 items-center justify-center rounded-md ${active ? "bg-brand text-white" : "bg-canvas text-muted"}`}>
                             <Icon className="size-4" />

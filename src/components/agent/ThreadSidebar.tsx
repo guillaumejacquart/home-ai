@@ -69,8 +69,8 @@ function ThreadItem({
     <li>
       <div
         className={`group flex w-full items-center gap-2 rounded-lg px-3 py-2 text-left text-sm transition ${
-          isActive ? "bg-brand-light text-brand-dark" : "text-ink hover:bg-brand-light/70"
-        } ${isJournal ? "border border-brand/20 bg-brand-light/50" : ""}`}
+          isActive ? "bg-brand-soft text-brand" : "text-ink hover:bg-brand-soft/70"
+        } ${isJournal ? "border border-brand/20 bg-brand-soft/50" : ""}`}
       >
         <button
           type="button"

@@ -19,8 +19,8 @@ export function PlanCard({ planText, setPlanText, onGenerateCode, onCancel, busy
   const t = useTranslations("appEditor");
   const tCommon = useTranslations("common");
   return (
-    <div className="rounded-lg border border-accent bg-accent-light p-3">
-      <h3 className="text-sm font-semibold text-accent">{t("planEditTitle")}</h3>
+    <div className="rounded-lg border border-brand bg-brand-soft p-3">
+      <h3 className="text-sm font-semibold text-brand">{t("planEditTitle")}</h3>
       <p className="mt-0.5 text-xs text-muted">{t("planEditHint")}</p>
       <Textarea
         value={planText}

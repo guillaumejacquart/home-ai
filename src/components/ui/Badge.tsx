@@ -3,10 +3,10 @@ import type { HTMLAttributes } from "react";
 export type BadgeVariant = "default" | "success" | "danger" | "neutral";
 
 const VARIANTS: Record<BadgeVariant, string> = {
-  default: "bg-brand-light text-brand-dark",
-  success: "bg-success-light text-success",
-  danger: "bg-danger-light text-danger",
-  neutral: "bg-neutral-light text-neutral",
+  default: "bg-brand-soft text-brand",
+  success: "bg-ok-soft text-ok",
+  danger: "bg-danger-soft text-danger",
+  neutral: "bg-surface text-muted",
 };
 
 export function Badge({

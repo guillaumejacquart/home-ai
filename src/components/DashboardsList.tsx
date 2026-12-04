@@ -146,7 +146,7 @@ export function DashboardsList() {
               </Link>
               <div className="flex flex-1 flex-col p-4">
                 <div className="mb-1 flex items-center justify-between gap-2">
-                  <Link href={`/dashboards/${d.id}`} className="truncate font-semibold text-brand group-hover:text-brand-dark">
+                  <Link href={`/dashboards/${d.id}`} className="truncate font-semibold text-brand group-hover:text-brand">
                     {d.name}
                   </Link>
                   <Badge variant={d.visibility === "family" ? "default" : "neutral"}>
@@ -156,10 +156,10 @@ export function DashboardsList() {
                 {d.description && <p className="line-clamp-2 text-sm text-muted">{d.description}</p>}
                 <div className="mt-2 text-xs text-muted">{t("updatedAt", { time: relativeTime(d.updatedAt) })}</div>
                 <div className="mt-3 flex gap-2">
-                  <Link href={`/dashboards/${d.id}`} className="flex-1 rounded-lg border border-line bg-white px-3 py-2 text-center text-sm font-medium hover:bg-brand-light/50">
+                  <Link href={`/dashboards/${d.id}`} className="flex-1 rounded-lg border border-line bg-white px-3 py-2 text-center text-sm font-medium hover:bg-brand-soft/50">
                     {t("edit")}
                   </Link>
-                  <Link href={`/d/${d.slug}`} className="flex-1 rounded-lg bg-brand px-3 py-2 text-center text-sm font-medium text-white hover:bg-brand-dark">
+                  <Link href={`/d/${d.slug}`} className="flex-1 rounded-lg bg-brand px-3 py-2 text-center text-sm font-medium text-white hover:bg-brand">
                     {t("view")}
                   </Link>
                 </div>

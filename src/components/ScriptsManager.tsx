@@ -508,7 +508,7 @@ export function ScriptsManager() {
                 <span className="text-xs text-muted">{t("lastRunResult")}</span>
               </div>
               {runResult[c.id].error && (
-                <pre className="mt-2 whitespace-pre-wrap rounded bg-danger-light p-2 text-xs text-danger">
+                <pre className="mt-2 whitespace-pre-wrap rounded bg-danger-soft p-2 text-xs text-danger">
                   {runResult[c.id].error}
                 </pre>
               )}
@@ -535,7 +535,7 @@ export function ScriptsManager() {
 
               {panelTab === "versions" && (
                 <TabPanel id="versions">
-                  <h4 className="mb-2 text-sm font-semibold text-brand-dark">
+                  <h4 className="mb-2 text-sm font-semibold text-brand">
                     {t("versionsTitle")}{" "}
                     <span className="font-normal text-muted">{t("versionsHint")}</span>
                   </h4>
@@ -588,7 +588,7 @@ export function ScriptsManager() {
 
               {panelTab === "runs" && (
                 <TabPanel id="runs">
-                  <h4 className="mb-2 text-sm font-semibold text-brand-dark">{t("runsTitle")}</h4>
+                  <h4 className="mb-2 text-sm font-semibold text-brand">{t("runsTitle")}</h4>
                   {(runs[c.id]?.length ?? 0) === 0 && (
                     <p className="text-sm text-muted">{t("noRuns")}</p>
                   )}
@@ -672,7 +672,7 @@ export function ScriptsManager() {
 
                     {editing.triggerKind === "webhook" && (
                       <div className="space-y-2 rounded-lg border border-line bg-white p-3">
-                        <p className="text-sm font-semibold text-brand-dark">{t("webhookTitle")}</p>
+                        <p className="text-sm font-semibold text-brand">{t("webhookTitle")}</p>
                         <p className="text-xs text-muted">{t("webhookHint")}</p>
                         <div className="flex items-center gap-2">
                           <code className="flex-1 truncate rounded bg-canvas px-2 py-1 text-xs">

@@ -30,17 +30,17 @@ export default async function AppRuntimePage({
       <header className="flex shrink-0 items-center gap-3 border-b border-line bg-white/80 px-4 py-2 backdrop-blur-md">
         <Link
           href="/apps"
-          className="flex items-center gap-1.5 rounded-lg px-2 py-1.5 text-sm font-medium text-muted transition hover:bg-brand-light hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand/30"
+          className="flex items-center gap-1.5 rounded-lg px-2 py-1.5 text-sm font-medium text-muted transition hover:bg-brand-soft hover:text-ink focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand/30"
         >
           <ArrowLeft className="size-4" />
           <span className="hidden sm:inline">Mes apps</span>
         </Link>
-        <span className="min-w-0 flex-1 truncate font-semibold text-brand-dark">
+        <span className="min-w-0 flex-1 truncate font-semibold text-brand">
           {app.name}
         </span>
         <Link
           href={`/apps/${app.id}`}
-          className="flex items-center gap-1.5 rounded-lg px-2 py-1.5 text-sm font-semibold text-brand transition hover:bg-brand-light hover:text-brand-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand/30"
+          className="flex items-center gap-1.5 rounded-lg px-2 py-1.5 text-sm font-semibold text-brand transition hover:bg-brand-soft hover:text-brand focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand/30"
         >
           <Pencil className="size-4" />
           <span className="hidden sm:inline">Modifier</span>

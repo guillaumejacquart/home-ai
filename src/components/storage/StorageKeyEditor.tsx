@@ -346,7 +346,7 @@ export function StorageKeyEditor({
       <div className="space-y-4">
         <Link
           href={backHref}
-          className="inline-flex items-center gap-1.5 text-sm font-medium text-brand hover:text-brand-dark"
+          className="inline-flex items-center gap-1.5 text-sm font-medium text-brand hover:text-brand"
         >
           <ArrowLeft className="size-4" />
           {backLabel ?? tCommon("back")}
@@ -360,7 +360,7 @@ export function StorageKeyEditor({
     <div className="space-y-4">
       <Link
         href={backHref}
-        className="inline-flex items-center gap-1.5 text-sm font-medium text-brand hover:text-brand-dark"
+        className="inline-flex items-center gap-1.5 text-sm font-medium text-brand hover:text-brand"
       >
         <ArrowLeft className="size-4" />
         {backLabel ?? tCommon("back")}

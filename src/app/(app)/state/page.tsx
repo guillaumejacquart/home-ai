@@ -178,7 +178,7 @@ export default function UserStatePage() {
 
       <Card className="space-y-3">
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-          <h2 className="font-semibold text-brand-dark">
+          <h2 className="font-semibold text-brand">
             {t("nodes", { count: filteredNodes.length })}
           </h2>
           <div className="flex items-center gap-2">
@@ -229,7 +229,7 @@ export default function UserStatePage() {
       </Card>
 
       <Card className="space-y-3">
-        <h2 className="font-semibold text-brand-dark">
+        <h2 className="font-semibold text-brand">
           {t("edges", { count: filteredEdges.length })}
         </h2>
         {filteredEdges.length === 0 ? (
