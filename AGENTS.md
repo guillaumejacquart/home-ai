@@ -1,5 +1,7 @@
 # Project conventions (home-ai)
 
+Audience: personal — built for me. Applies the shared visual identity (perso/AGENTS.md).
+
 Project-specific conventions for AI agents working in this repo. Read this before
 editing code.
 

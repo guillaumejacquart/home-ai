@@ -1,15 +1,16 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Inter } from "next/font/google";
+import { Public_Sans, Rubik } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { getLocale, getTranslations } from "next-intl/server";
 import "./globals.css";
 import "react-grid-layout/css/styles.css";
 import "react-resizable/css/styles.css";
 
-const inter = Inter({
+const rubik = Rubik({ subsets: ["latin"], variable: "--font-rubik", display: "swap" });
+const publicSans = Public_Sans({
   subsets: ["latin"],
-  variable: "--font-inter",
+  variable: "--font-public-sans",
   display: "swap",
 });
 
@@ -28,7 +29,7 @@ export default async function RootLayout({
 }) {
   const locale = await getLocale();
   return (
-    <html lang={locale} className={inter.variable}>
+    <html lang={locale} className={`${rubik.variable} ${publicSans.variable}`}>
       <body className="min-h-screen antialiased">
         <NextIntlClientProvider>{children}</NextIntlClientProvider>
         {/* Umami analytics (stats.guillaumejacquart.com). Skipped in dev. */}
